@@ -1,0 +1,55 @@
+# Secrets & local API keys (NEVER commit)
+
+.env
+
+.env.*
+
+!.env.example
+
+
+
+# Python virtual environments & cache
+
+.venv/
+
+venv/
+
+__pycache__/
+
+*.py[cod]
+
+*.egg-info/
+
+
+
+# Local runtime usage log
+
+obsidian_vault/.vaultgen_usage.json
+
+.vaultgen_usage.json
+
+
+
+# OS / editor artifacts
+
+.DS_Store
+
+Thumbs.db
+
+.vscode/
+
+.idea/
+
+
+
+# Obsidian local workspace UI state (safe to ignore if committing the vault)
+
+obsidian_vault/.obsidian/workspace*.json
+
+obsidian_vault/.obsidian/cache
+
+
+
+# Uncomment the line below ONLY if you do NOT want to publish your generated study notes
+
+# obsidian_vault/

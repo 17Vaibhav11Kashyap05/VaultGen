@@ -1,0 +1,565 @@
+{
+  "Java": [
+    {
+      "id": "01",
+      "slug": "OOP_Pillars",
+      "title": "OOP Pillars (Encapsulation, Inheritance, Polymorphism, Abstraction)",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "oop",
+        "semester4",
+        "core"
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "Exception_Handling",
+      "title": "Exception Handling (Hierarchy, try-catch-finally, Custom Exceptions)",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "exceptions",
+        "semester4",
+        "core"
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "Multithreading_Concurrency",
+      "title": "Multithreading & Concurrency (Lifecycle, Synchronization, Deadlock)",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "multithreading",
+        "concurrency",
+        "semester4"
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "Collections_Framework",
+      "title": "Collections Framework (List, Set, Map, Queue Internals)",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "collections",
+        "data-structures",
+        "semester4"
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "Generics_Type_Erasure",
+      "title": "Generics, Wildcards (PECS) & Type Erasure",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "generics",
+        "semester4"
+      ]
+    },
+    {
+      "id": "06",
+      "slug": "Streams_and_Lambdas",
+      "title": "Functional Interfaces, Lambda Expressions & Stream API",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "streams",
+        "lambdas",
+        "functional",
+        "semester4"
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "JDBC_Database_Connectivity",
+      "title": "JDBC Architecture, PreparedStatement & Connection Pooling",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "jdbc",
+        "database",
+        "semester4"
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "JVM_Memory_Model_GC",
+      "title": "JVM Architecture, Memory Model (Heap/Stack) & Garbage Collection",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "jvm",
+        "memory",
+        "gc",
+        "semester4"
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "Strings_StringBuilder_StringBuffer",
+      "title": "String Immutability, String Pool, StringBuilder & StringBuffer",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "semester4",
+        "strings",
+        "memory"
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "Inner_Classes_and_Nested_Types",
+      "title": "Inner Classes, Static Nested, Local & Anonymous Classes",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "semester4",
+        "oop"
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "Java_IO_Streams_and_NIO",
+      "title": "Java I/O (Byte vs Character Streams), Serialization & NIO.2",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "semester4",
+        "io",
+        "serialization"
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "ExecutorService_and_CompletableFuture",
+      "title": "Thread Pools, ExecutorService, Callable/Future & CompletableFuture",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "semester4",
+        "concurrency",
+        "multithreading"
+      ]
+    },
+    {
+      "id": "13",
+      "slug": "Locks_Atomic_and_ConcurrentCollections",
+      "title": "ReentrantLock, volatile, Atomic Classes & ConcurrentHashMap",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "semester4",
+        "concurrency",
+        "jmm"
+      ]
+    },
+    {
+      "id": "14",
+      "slug": "HashMap_Equals_HashCode_Contract",
+      "title": "HashMap Internals, Treeification & equals()/hashCode() Contract",
+      "difficulty": "hard",
+      "tags": [
+        "java",
+        "semester4",
+        "collections",
+        "internals"
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "Comparator_vs_Comparable_Sorting",
+      "title": "Comparable vs Comparator, TimSort & Custom Ordering",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "semester4",
+        "collections",
+        "sorting"
+      ]
+    },
+    {
+      "id": "16",
+      "slug": "Reflection_and_Annotations",
+      "title": "Reflection API, Custom Annotations & Runtime Retention",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "semester4",
+        "reflection",
+        "annotations"
+      ]
+    },
+    {
+      "id": "17",
+      "slug": "Core_Design_Patterns_Java",
+      "title": "GoF Design Patterns in Java (Singleton, Factory, Builder, Observer, Strategy)",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "semester4",
+        "design-patterns",
+        "oop"
+      ]
+    },
+    {
+      "id": "18",
+      "slug": "SOLID_Principles_in_Java",
+      "title": "SOLID Principles with Java Refactoring Examples",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "semester4",
+        "oop",
+        "architecture"
+      ]
+    },
+    {
+      "id": "19",
+      "slug": "Optional_Records_Sealed_Classes",
+      "title": "Modern Java Features (Optional, Records, Sealed Classes & Pattern Matching)",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "semester4",
+        "modern-java"
+      ]
+    },
+    {
+      "id": "20",
+      "slug": "Java_Networking_Sockets",
+      "title": "Socket Programming in Java (TCP/UDP, ServerSocket & Multi-Client Server)",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "semester4",
+        "networking",
+        "sockets"
+      ]
+    },
+    {
+      "id": "21",
+      "slug": "Java_Swing_AWT_Event_Handling",
+      "title": "Event-Driven GUI Programming (AWT/Swing, Event Delegation Model & Listeners)",
+      "difficulty": "easy",
+      "tags": [
+        "java",
+        "semester4",
+        "gui",
+        "swing"
+      ]
+    },
+    {
+      "id": "22",
+      "slug": "Java_Exam_Coding_Problems",
+      "title": "Top 10 Java University Exam & Lab Coding Problems (Solved)",
+      "difficulty": "medium",
+      "tags": [
+        "java",
+        "semester4",
+        "exam-prep",
+        "lab"
+      ]
+    }
+  ],
+  "DAA": [
+    {
+      "id": "01",
+      "slug": "Asymptotic_Notation",
+      "title": "Asymptotic Analysis & Notations (Big-O, Omega, Theta)",
+      "difficulty": "easy",
+      "tags": [
+        "daa",
+        "complexity",
+        "asymptotic",
+        "semester4"
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "Recurrence_Relations",
+      "title": "Solving Recurrence Relations (Substitution, Tree & Master Theorem)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "recurrence",
+        "master-theorem",
+        "semester4"
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "Divide_and_Conquer",
+      "title": "Divide and Conquer (Merge Sort, Quick Sort & Binary Search)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "divide-and-conquer",
+        "sorting",
+        "semester4"
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "Greedy_Algorithms",
+      "title": "Greedy Algorithms (Activity Selection, Huffman Coding & Fractional Knapsack)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "greedy",
+        "optimization",
+        "semester4"
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "Dynamic_Programming",
+      "title": "Dynamic Programming (0/1 Knapsack, LCS & Matrix Chain Multiplication)",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "dp",
+        "dynamic-programming",
+        "semester4"
+      ]
+    },
+    {
+      "id": "06",
+      "slug": "Backtracking",
+      "title": "Backtracking (N-Queens, Subset Sum & Graph Coloring)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "backtracking",
+        "search",
+        "semester4"
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "Branch_and_Bound",
+      "title": "Branch and Bound (0/1 Knapsack & Traveling Salesperson Problem)",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "branch-and-bound",
+        "tsp",
+        "semester4"
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "Graph_Algorithms",
+      "title": "Graph Algorithms (BFS, DFS, Dijkstra, Bellman-Ford, Kruskal & Prim)",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "graphs",
+        "shortest-path",
+        "mst",
+        "semester4"
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "NP_Completeness",
+      "title": "P, NP, NP-Hard & NP-Complete Problems with Polynomial Reductions",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "np-complete",
+        "complexity-theory",
+        "semester4"
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "Amortized_Analysis",
+      "title": "Amortized Analysis (Aggregate, Accounting & Potential Methods)",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "semester4",
+        "complexity",
+        "amortized"
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "Heap_Sort_and_Priority_Queues",
+      "title": "Binary Heaps, Heapify, Heap Sort & Priority Queues",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "semester4",
+        "sorting",
+        "heaps"
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "Linear_Time_Sorting",
+      "title": "Non-Comparison Sorting (Counting Sort, Radix Sort & Bucket Sort)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "semester4",
+        "sorting",
+        "linear-time"
+      ]
+    },
+    {
+      "id": "13",
+      "slug": "Strassen_Matrix_and_Closest_Pair",
+      "title": "Strassen's Matrix Multiplication & Closest Pair of Points",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "semester4",
+        "divide-and-conquer"
+      ]
+    },
+    {
+      "id": "14",
+      "slug": "Disjoint_Set_Union_DSU",
+      "title": "Disjoint Set Union (Union by Rank & Path Compression)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "semester4",
+        "data-structures",
+        "graphs"
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "Job_Sequencing_and_Optimal_Merge",
+      "title": "Job Sequencing with Deadlines & Optimal Merge Pattern",
+      "difficulty": "easy",
+      "tags": [
+        "daa",
+        "semester4",
+        "greedy"
+      ]
+    },
+    {
+      "id": "16",
+      "slug": "Floyd_Warshall_All_Pairs",
+      "title": "All-Pairs Shortest Paths (Floyd-Warshall & Transitive Closure)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "semester4",
+        "dp",
+        "graphs"
+      ]
+    },
+    {
+      "id": "17",
+      "slug": "Optimal_BST_and_Coin_Change",
+      "title": "Optimal Binary Search Tree (OBST) & DP Coin Change / Edit Distance",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "semester4",
+        "dp"
+      ]
+    },
+    {
+      "id": "18",
+      "slug": "Topological_Sort_and_SCC",
+      "title": "Topological Sort (Kahn's & DFS) & Strongly Connected Components (Kosaraju/Tarjan)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "semester4",
+        "graphs",
+        "dfs"
+      ]
+    },
+    {
+      "id": "19",
+      "slug": "Articulation_Points_and_Bridges",
+      "title": "Articulation Points, Bridges & Biconnected Components",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "semester4",
+        "graphs",
+        "dfs"
+      ]
+    },
+    {
+      "id": "20",
+      "slug": "String_Matching_KMP_RabinKarp",
+      "title": "String Matching Algorithms (Naive, Rabin-Karp, KMP & LPS Array)",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "semester4",
+        "strings",
+        "kmp"
+      ]
+    },
+    {
+      "id": "21",
+      "slug": "Network_Flow_Ford_Fulkerson",
+      "title": "Maximum Flow (Ford-Fulkerson, Edmonds-Karp & Max-Flow Min-Cut)",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "semester4",
+        "graphs",
+        "network-flow"
+      ]
+    },
+    {
+      "id": "22",
+      "slug": "Approximation_and_Randomized_Algorithms",
+      "title": "Approximation Algorithms (Vertex Cover, TSP) & Randomized QuickSort",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "semester4",
+        "np",
+        "randomized"
+      ]
+    },
+    {
+      "id": "23",
+      "slug": "Hamiltonian_Cycle_and_Rat_in_Maze",
+      "title": "Backtracking Deep Dive (Hamiltonian Cycle, m-Coloring & Rat in a Maze)",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "semester4",
+        "backtracking"
+      ]
+    },
+    {
+      "id": "24",
+      "slug": "15_Puzzle_and_Job_Assignment_BB",
+      "title": "Branch & Bound Deep Dive (15-Puzzle Problem & Job Assignment)",
+      "difficulty": "hard",
+      "tags": [
+        "daa",
+        "semester4",
+        "branch-and-bound"
+      ]
+    },
+    {
+      "id": "25",
+      "slug": "DAA_Master_Cheat_Sheet",
+      "title": "DAA Algorithm Selection & Complexity Master Cheat Sheet",
+      "difficulty": "medium",
+      "tags": [
+        "daa",
+        "semester4",
+        "exam-prep",
+        "cheat-sheet"
+      ]
+    }
+  ]
+}
