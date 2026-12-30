@@ -1,4 +1,4 @@
-# vaultgen
+VaultGen
 
 A Python CLI tool that batch-generates a complete, cross-linked Obsidian Markdown study vault (Java & Design and Analysis of Algorithms) using any OpenAI-compatible API gateway (Google AI Studio, HiDevs, OpenRouter, etc.).
 
@@ -18,14 +18,18 @@ Multi-pass-safe Master MOC (00_Index.md) — deterministically merges existing n
 
 Custom syllabus & dry-run mode — accepts JSON or plain-text syllabi (--syllabus), filters by --subject / --topic / --limit, lists gateway models (--list-models), and estimates token cost (--dry-run).
 
+Screenshots
+
 Project Structure
 
-vaultgen/
+VaultGen/
 ├── vaultgen.py          # Main CLI generator
 ├── topics.json          # 47 topics (22 Java + 25 DAA)
 ├── .env.example         # Environment template (copy to .env)
 ├── .gitignore           # Excludes .env, .venv, usage logs
 ├── requirements.txt     # openai, python-dotenv, httpx
+├── assets/
+│   └── graph_view.png   # Obsidian Graph View screenshot
 ├── README.md
 └── obsidian_vault/      # Generated output (open this folder in Obsidian)
     ├── 00_Index.md      # Master Map of Content (MOC)
@@ -33,16 +37,10 @@ vaultgen/
     └── DAA/             # 01_Asymptotic_Notation.md ... 25_DAA_Master_Cheat_Sheet.md
 
 
-Screenshots
-
-<!-- Add your own screenshots after opening obsidian_vault/ in Obsidian -->
-<!--  -->
-<!--  -->
-
 Quick Start (Windows CMD)
 
-git clone https://github.com/17Vaibhav11Kashyap05/vaultgen.git
-cd vaultgen
+git clone https://github.com/17Vaibhav11Kashyap05/VaultGen.git
+cd VaultGen
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
@@ -87,7 +85,7 @@ Tip for strict 4,000 TPM gateways (e.g., HiDevs): keep --max-tokens 2200 and use
 
 Opening in Obsidian
 
-Open Obsidian → Open folder as vault → select vaultgen/obsidian_vault (not the outer repo folder).
+Open Obsidian → Open folder as vault → select VaultGen/obsidian_vault (not the outer repo folder).
 
 Open 00_Index.md to navigate all topics.
 
