@@ -1,4 +1,4 @@
-vaultgen
+# vaultgen
 
 A Python CLI tool that batch-generates a complete, cross-linked Obsidian Markdown study vault (Java & Design and Analysis of Algorithms) using any OpenAI-compatible API gateway (Google AI Studio, HiDevs, OpenRouter, etc.).
 
