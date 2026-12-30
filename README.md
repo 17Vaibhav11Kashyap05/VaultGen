@@ -18,7 +18,7 @@ Multi-pass-safe Master MOC (00_Index.md) — deterministically merges existing n
 
 Custom syllabus & dry-run mode — accepts JSON or plain-text syllabi (--syllabus), filters by --subject / --topic / --limit, lists gateway models (--list-models), and estimates token cost (--dry-run).
 
-Screenshot[assets/graph_view.png]
+[assets/graph_view.png]
 
 ## Project Structure
 
