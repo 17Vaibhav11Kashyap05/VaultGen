@@ -1,10 +1,10 @@
-VaultGen
+# VaultGen
 
 A Python CLI tool that batch-generates a complete, cross-linked Obsidian Markdown study vault (Java & Design and Analysis of Algorithms) using any OpenAI-compatible API gateway (Google AI Studio, HiDevs, OpenRouter, etc.).
 
 Built to turn a syllabus JSON/TXT file into exam-ready revision notes with Mermaid diagrams, complexity/comparison tables, annotated code, dry-run traces, 5 viva trap questions, and bidirectional [[WikiLinks]].
 
-Features
+## Features
 
 Multi-provider OpenAI-compatible support — works with Google AI Studio (https://generativelanguage.googleapis.com/v1beta/openai/), HiDevs (https://llm.hidevs.xyz/v1), or any custom BASE_URL in .env.
 
@@ -18,9 +18,9 @@ Multi-pass-safe Master MOC (00_Index.md) — deterministically merges existing n
 
 Custom syllabus & dry-run mode — accepts JSON or plain-text syllabi (--syllabus), filters by --subject / --topic / --limit, lists gateway models (--list-models), and estimates token cost (--dry-run).
 
-Screenshots
+Screenshot[assets/graph_view.png]
 
-Project Structure
+## Project Structure
 
 VaultGen/
 ├── vaultgen.py          # Main CLI generator
@@ -37,7 +37,7 @@ VaultGen/
     └── DAA/             # 01_Asymptotic_Notation.md ... 25_DAA_Master_Cheat_Sheet.md
 
 
-Quick Start (Windows CMD)
+## Quick Start (Windows CMD)
 
 git clone https://github.com/17Vaibhav11Kashyap05/VaultGen.git
 cd VaultGen
@@ -60,7 +60,7 @@ HIDEVS_KEY_1=your_api_key_here
 SSL_VERIFY=true
 
 
-Usage
+# Usage
 
 # 1. Preview queued notes and token estimate (0 API calls)
 python vaultgen.py --dry-run
